@@ -104,8 +104,10 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
   
   // --- Week 10 (w/c 30 Nov 2026) ---
   { id: id(), date: "2026-12-01", time: "10:00-14:00", title: "Creative Practice – Creative Bootcamp", location: "RHUL McCrea 0-02", type: "creative" },
-  { id: id(), date: "2026-12-02", time: "10:00-13:00", title: "Inclusive Research Session 4", location: "Surrey 35BA00", type: "inclusion" },
+  { id: id(), date: "2026-12-02", time: "10:00-11:00", title: "Researcher Development with prof Adrian Hilton", location: "Surrey 35BA00", type: "development" 
+  { id: id(), date: "2026-12-02", time: "11:15-13:00", title: "Inclusive Research Session 4", location: "Surrey 35BA00", type: "inclusion" },
   { id: id(), date: "2026-12-02", time: "14:00-15:00", title: "Guest Lecture", location: "Surrey", type: "core" },
+  { id: id(), date: "2026-12-03", time: "14:00-15:00", title: "Hackathon Retro feedback session", location: "online", type: "core" },
 
   // --- Week 11 (w/c 7 Dec 2026) ---
   { id: id(), date: "2026-12-05", time: "16:00-17:00", title: "Open Inclusion Assessment 1 deadline", location: "-", type: "inclusion" },
