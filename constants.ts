@@ -110,7 +110,6 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
   { id: id(), date: "2026-12-03", time: "14:00-15:00", title: "Hackathon Retro feedback session", location: "online", type: "core" },
 
   // --- Week 11 (w/c 7 Dec 2026) ---
-  { id: id(), date: "2026-12-05", time: "16:00-17:00", title: "Open Inclusion Assessment 1 deadline", location: "-", type: "inclusion" },
   { id: id(), date: "2026-12-08", time: "All Day", title: "CVMP, London (optional)", location: "London", type: "core" },
   { id: id(), date: "2026-12-09", time: "All Day", title: "CVMP, London (optional)", location: "London", type: "core" },
 
@@ -123,18 +122,13 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
 // ------------- 2027 (unchanged – not covered by the Sem 1 sheet) -----------------
   
   // CHALLENGES (Simulating ranges with explicit entries for simplicity of the example)
-  { id: id(), date: "2027-01-19", time: "", title: "CDT Industry Event", location: "Google London", type: "challenge" },
+  { id: id(), date: "2027-01-19", time: "", title: " please ignore", location: "", type: "challenge" },
   
   // ETHICS — bootcamp postponed from 3 & 10 Dec 2026, now running across four Thursdays
   { id: id(), date: "2027-01-14", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
   { id: id(), date: "2027-01-21", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
   { id: id(), date: "2027-01-28", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
   { id: id(), date: "2027-02-04", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
-
-  // AI SURGERIES
-  { id: id(), date: "2027-01-29", time: "11:00-12:30", title: "AI Surgery (optional)", location: "21BA02", type: "ai" },
-  { id: id(), date: "2027-02-05", time: "11:00-12:30", title: "AI Surgery (optional)", location: "32BA00", type: "ai" },
-  { id: id(), date: "2027-02-12", time: "11:00-12:30", title: "AI Surgery (optional)", location: "32BA00", type: "ai" },
 
   // RRI
   { id: id(), date: "2027-03-12", time: "09:00-17:00", title: "RRI with Orbit Day 1", location: "21BA02", type: "ethics" },
