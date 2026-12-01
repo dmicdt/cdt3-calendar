@@ -24,7 +24,7 @@ export const HOLIDAYS: Record<string, string> = {
  * The published calendar stops here: Semester 2 dates below are provisional and
  * are hidden from the site, the ICS feed and the countdown until confirmed.
  */
-export const CALENDAR_END = '2026-01-01';
+export const CALENDAR_END = '2027-02-28';
 
 // Helper to generate unique IDs
 const id = () => Math.random().toString(36).substr(2, 9);
@@ -104,26 +104,30 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
   
   // --- Week 10 (w/c 30 Nov 2026) ---
   { id: id(), date: "2026-12-01", time: "10:00-14:00", title: "Creative Practice – Creative Bootcamp", location: "RHUL McCrea 0-02", type: "creative" },
-  { id: id(), date: "2026-12-02", time: "10:00-11:00", title: "Researcher Development with prof Adrian Hilton", location: "Surrey 35BA00", type: "development" },
-  { id: id(), date: "2026-12-02", time: "11:15-13:00", title: "Inclusive Research Session 4", location: "Surrey 35BA00", type: "inclusion" },
+  { id: id(), date: "2026-12-02", time: "10:00-13:00", title: "Inclusive Research Session 4", location: "Surrey 35BA00", type: "inclusion" },
   { id: id(), date: "2026-12-02", time: "14:00-15:00", title: "Guest Lecture", location: "Surrey", type: "core" },
-  { id: id(), date: "2026-12-03", time: "14:00-15:00", title: "Hackathon Retro feedback session", location: "online", type: "core" },
 
   // --- Week 11 (w/c 7 Dec 2026) ---
-  { id: id(), date: "2026-12-08", time: "All Day", title: "CVMP, London (optional)", location: "London", type: "core" },
-  { id: id(), date: "2026-12-09", time: "All Day", title: "CVMP, London (optional)", location: "London", type: "core" },
+  { id: id(), date: "2026-12-05", time: "16:00-17:00", title: "Open Inclusion Assessment 1 deadline", location: "-", type: "inclusion" },
+  { id: id(), date: "2026-12-08", time: "All Day", title: "CVMP, London (optional – attendance TBC)", location: "London", type: "core" },
+  { id: id(), date: "2026-12-09", time: "All Day", title: "CVMP, London (optional – attendance TBC)", location: "London", type: "core" },
 
   // --- Week 12 (w/c 14 Dec 2026) ---
   { id: id(), date: "2026-12-14", time: "10:00-13:00", title: "Creative Practice – VP Workshop", location: "RHUL Futures Studio", type: "creative" },
-  { id: id(), date: "2026-12-15", time: "10:00-13:00", title: "Deaf Awareness Training (optional)", location: "Surrey 21BA02", type: "inclusion" },
 
   // Winter vacation at RHUL & Surrey begins 24 Dec 2026 (see HOLIDAYS above)
 
 // ------------- 2027 (unchanged – not covered by the Sem 1 sheet) -----------------
- 
+  { id: id(), date: "2027-01-08", time: "15:00-16:00", title: "Open Inclusion Drop in", location: "Online", type: "inclusion" },
+  { id: id(), date: "2027-01-13", time: "11:00-11:45", title: "Mini Challenge Feedback -- Creative Equity", location: "Online", type: "core" },
+  { id: id(), date: "2027-01-13", time: "12:00-12:45", title: "Mini Challenge Feedback -- Learning Difference Adaptation", location: "Online", type: "core" },
+  { id: id(), date: "2027-01-13", time: "13:00-13:45", title: "Mini Challenge Feedback -- Media Archive Discoverability", location: "Online", type: "core" },
+  { id: id(), date: "2027-01-13", time: "15:30-16:15", title: "Mini Challenge Feedback -- Adapting to Emotion", location: "Online", type: "core" },
+  { id: id(), date: "2027-01-15", time: "16:00-17:00", title: "Open Inclusion Assessment 2 deadline", location: "-", type: "inclusion" },
+  { id: id(), date: "2027-01-16", time: "14:00-14:45", title: "Mini Challenge Feedback -- Community Driven Futures", location: "Online", type: "core" },
   
   // CHALLENGES (Simulating ranges with explicit entries for simplicity of the example)
-  
+  { id: id(), date: "2027-01-19", time: "", title: "CDT Industry Event", location: "Google London", type: "challenge" },
   
   // ETHICS — bootcamp postponed from 3 & 10 Dec 2026, now running across four Thursdays
   { id: id(), date: "2027-01-14", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
@@ -132,13 +136,22 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
   { id: id(), date: "2027-02-04", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
 
   // AI SURGERIES
-  
+  { id: id(), date: "2027-01-29", time: "11:00-12:30", title: "AI Surgery (optional)", location: "21BA02", type: "ai" },
+  { id: id(), date: "2027-02-05", time: "11:00-12:30", title: "AI Surgery (optional)", location: "32BA00", type: "ai" },
+  { id: id(), date: "2027-02-12", time: "11:00-12:30", title: "AI Surgery (optional)", location: "32BA00", type: "ai" },
 
   // RRI
-  
+  { id: id(), date: "2027-03-12", time: "09:00-17:00", title: "RRI with Orbit Day 1", location: "21BA02", type: "ethics" },
+  { id: id(), date: "2027-03-19", time: "09:00-17:00", title: "RRI with Orbit Day 2", location: "21BA02", type: "ethics" },
 
   // Optional
-  
+  { id: id(), date: "2027-03-26", time: "11:00-12:45", title: "Academic Writing and Research Good Practice (optional)", location: "21BA02", type: "core" },
+  { id: id(), date: "2027-03-31", time: "11:00-12:30", title: "Industry Skills Sharing by Tom Grey (optional)", location: "21BA02", type: "core" },
+
+  { id: id(), date: "2027-04-20", time: "All Day", title: "Spring Challenges kick-off event (Please see calendar invite for more details)", location: "Shilling Building, RHUL", type: "challenge" },
+  { id: id(), date: "2027-05-29", time: "All Day", title: "CDT Spring Challenge Final Presentations (Please see calendar invite for more details)", location: "Surrey 02IFH01", type: "challenge" },
+
+  { id: id(), date: "2027-06-04", time: "13:30-14:30", title: "External Seminar with Philip McLauchlan", location: "21BA02", type: "core" },
 ];
 
 // Helper to fill in ranges (Challenge Hackathon, etc)
