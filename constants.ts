@@ -121,13 +121,6 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
   // Winter vacation at RHUL & Surrey begins 24 Dec 2026 (see HOLIDAYS above)
 
 // ------------- 2027 (unchanged – not covered by the Sem 1 sheet) -----------------
-  { id: id(), date: "2027-01-08", time: "15:00-16:00", title: "Open Inclusion Drop in", location: "Online", type: "inclusion" },
-  { id: id(), date: "2027-01-13", time: "11:00-11:45", title: "Mini Challenge Feedback -- Creative Equity", location: "Online", type: "core" },
-  { id: id(), date: "2027-01-13", time: "12:00-12:45", title: "Mini Challenge Feedback -- Learning Difference Adaptation", location: "Online", type: "core" },
-  { id: id(), date: "2027-01-13", time: "13:00-13:45", title: "Mini Challenge Feedback -- Media Archive Discoverability", location: "Online", type: "core" },
-  { id: id(), date: "2027-01-13", time: "15:30-16:15", title: "Mini Challenge Feedback -- Adapting to Emotion", location: "Online", type: "core" },
-  { id: id(), date: "2027-01-15", time: "16:00-17:00", title: "Open Inclusion Assessment 2 deadline", location: "-", type: "inclusion" },
-  { id: id(), date: "2027-01-16", time: "14:00-14:45", title: "Mini Challenge Feedback -- Community Driven Futures", location: "Online", type: "core" },
   
   // CHALLENGES (Simulating ranges with explicit entries for simplicity of the example)
   { id: id(), date: "2027-01-19", time: "", title: "CDT Industry Event", location: "Google London", type: "challenge" },
