@@ -122,7 +122,6 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
 // ------------- 2027 (unchanged – not covered by the Sem 1 sheet) -----------------
   
   // CHALLENGES (Simulating ranges with explicit entries for simplicity of the example)
-  { id: id(), date: "2027-01-19", time: "", title: " please ignore", location: "", type: "challenge" },
   
   // ETHICS — bootcamp postponed from 3 & 10 Dec 2026, now running across four Thursdays
   { id: id(), date: "2027-01-14", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
