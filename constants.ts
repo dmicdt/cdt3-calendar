@@ -114,7 +114,7 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
   { id: id(), date: "2026-12-09", time: "All Day", title: "CVMP, London (optional)", location: "London", type: "core" },
 
   // --- Week 12 (w/c 14 Dec 2026) ---
-  { id: id(), date: "2026-12-14", time: "10:00-13:00", title: "Creative Practice – VP Workshop", location: "RHUL Futures Studio", type: "creative" },
+  { id: id(), date: "2026-12-14", time: "11:00-14:00", title: "Creative Practice – VP Workshop", location: "RHUL Futures Studio", type: "creative" },
  { id: id(), date: "2026-12-15", time: "10:00-13:00", title: "Deaf Awareness Training (optional)", location: "Surrey 21BA02", type: "inclusion" },
 
   // Winter vacation at RHUL & Surrey begins 24 Dec 2026 (see HOLIDAYS above)
