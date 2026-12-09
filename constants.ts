@@ -7,9 +7,9 @@ export const HOLIDAYS: Record<string, string> = {
   '2026-12-28': 'Boxing Day (substitute day)',
   '2026-12-29': 'Uni Closure', '2026-12-30': 'Uni Closure', '2026-12-31': 'Uni Closure',
   '2027-01-01': 'New Year’s Day', '2027-01-02': 'VC Day',
-  '2027-04-02': 'Uni Closure', '2027-04-03': 'Good Friday', '2027-04-06': 'Easter Monday',
-  '2027-04-07': 'Uni Closure', '2027-04-08': 'Uni Closure',
-  '2027-05-04': 'Early May Bank Holiday', '2027-05-25': 'Spring Bank Holiday', 
+  '2027-03-25': 'Uni Closure', '2027-03-26': 'Good Friday', '2027-03-29': 'Easter Monday',
+  '2027-03-30': 'Uni Closure', '2027-03-31': 'Uni Closure',
+  '2027-05-03': 'Early May Bank Holiday', '2027-05-31': 'Spring Bank Holiday', 
   '2027-08-31': 'August Bank Holiday',
   // University of Surrey 2027/27 winter closure
   '2027-12-24': "Vice-Chancellor's discretionary day",
@@ -129,13 +129,13 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
   { id: id(), date: "2027-01-28", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
   { id: id(), date: "2027-02-04", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
 
-  // RRI
-  { id: id(), date: "2027-03-12", time: "09:00-17:00", title: "RRI with Orbit Day 1", location: "21BA02", type: "ethics" },
-  { id: id(), date: "2027-03-19", time: "09:00-17:00", title: "RRI with Orbit Day 2", location: "21BA02", type: "ethics" },
-
-  // Optional
-  { id: id(), date: "2027-03-26", time: "11:00-12:45", title: "Academic Writing and Research Good Practice (optional)", location: "21BA02", type: "core" },
-  { id: id(), date: "2027-03-31", time: "11:00-12:30", title: "Industry Skills Sharing by Tom Grey (optional)", location: "21BA02", type: "core" },
+  // RESEARCHER DEVELOPMENT
+{ id: id(), date: "2027-02-18", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+{ id: id(), date: "2027-02-25", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+{ id: id(), date: "2027-03-04", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+{ id: id(), date: "2027-03-11", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+{ id: id(), date: "2027-03-18", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+  
 
   { id: id(), date: "2027-04-20", time: "All Day", title: "Spring Challenges kick-off event (Please see calendar invite for more details)", location: "Shilling Building, RHUL", type: "challenge" },
   { id: id(), date: "2027-05-29", time: "All Day", title: "CDT Spring Challenge Final Presentations (Please see calendar invite for more details)", location: "Surrey 02IFH01", type: "challenge" },
