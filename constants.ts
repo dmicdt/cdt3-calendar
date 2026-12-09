@@ -130,11 +130,12 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
   { id: id(), date: "2027-02-04", time: "10:00-15:30", title: "Ethics Bootcamp", location: "Surrey 35BA00", type: "ethics" },
 
   // RESEARCHER DEVELOPMENT
-{ id: id(), date: "2027-02-18", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
-{ id: id(), date: "2027-02-25", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
-{ id: id(), date: "2027-03-04", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
-{ id: id(), date: "2027-03-11", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
-{ id: id(), date: "2027-03-18", time: "14:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+{ id: id(), date: "2027-02-11", time: "10:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+{ id: id(), date: "2027-02-18", time: "10:00-16:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+{ id: id(), date: "2027-02-25", time: "12:00-17:00", title: "Researcher Development", location: "RHUL Shilling Lecture Theatre", type: "development" },
+{ id: id(), date: "2027-03-04", time: "12:00-17:00", title: "Creative Practice Bootcamp Day 2", location: "RHUL Arts Lecture Theatre", type: "creative" },
+{ id: id(), date: "2027-03-11", time: "10:00-17:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
+{ id: id(), date: "2027-03-18", time: "10:00-17:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
   
 
   { id: id(), date: "2027-04-20", time: "All Day", title: "Spring Challenges kick-off event (Please see calendar invite for more details)", location: "Shilling Building, RHUL", type: "challenge" },
