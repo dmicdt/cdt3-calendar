@@ -174,7 +174,6 @@ const App: React.FC = () => {
                 <AgendaView weeks={weeks} todayStr={todayStr} onEventClick={setSelectedEvent} />
                 <div className="flex items-center justify-center gap-2 p-4 -mt-12 mb-8 rounded-lg border border-dashed border-gray-300 dark:border-slate-700 bg-gray-50 dark:bg-slate-900/60 text-sm text-gray-500 dark:text-slate-400 italic font-medium text-center">
                     <Info size={16} className="text-[#a8861a] dark:text-[#D4AF37] shrink-0" />
-                    Semester 2 schedule will be added in due course
                 </div>
             </>
         )}
