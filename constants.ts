@@ -24,7 +24,7 @@ export const HOLIDAYS: Record<string, string> = {
  * The published calendar stops here: Semester 2 dates below are provisional and
  * are hidden from the site, the ICS feed and the countdown until confirmed.
  */
-export const CALENDAR_END = '2027-04-06';
+export const CALENDAR_END = '2027-06-04';
 
 // Helper to generate unique IDs
 const id = () => Math.random().toString(36).substr(2, 9);
@@ -138,6 +138,13 @@ export const INITIAL_EVENTS: CalendarEvent[] = [
 { id: id(), date: "2027-03-18", time: "10:00-17:00", title: "Researcher Development", location: "Surrey 21BA02", type: "development" },
   
 
+  // --- Challenge Prep Week (12-16 Apr 2027) ---
+  { id: id(), date: "2027-04-12", time: "10:00-16:00", title: "Challenge Prep", location: "TBC", type: "challenge" },
+  { id: id(), date: "2027-04-13", time: "10:00-16:00", title: "Challenge Prep", location: "TBC", type: "challenge" },
+  { id: id(), date: "2027-04-14", time: "10:00-16:00", title: "Challenge Prep", location: "TBC", type: "challenge" },
+  { id: id(), date: "2027-04-15", time: "10:00-16:00", title: "Challenge Prep", location: "TBC", type: "challenge" },
+  { id: id(), date: "2027-04-16", time: "10:00-16:00", title: "Challenge Prep", location: "TBC", type: "challenge" },
+
   { id: id(), date: "2027-04-20", time: "All Day", title: "Spring Challenges kick-off event (Please see calendar invite for more details)", location: "Shilling Building, RHUL", type: "challenge" },
   { id: id(), date: "2027-05-29", time: "All Day", title: "CDT Spring Challenge Final Presentations (Please see calendar invite for more details)", location: "Surrey 02IFH01", type: "challenge" },
 
@@ -150,7 +157,8 @@ const addRange = (
   end: string,
   title: string,
   type: EventType,
-  location: string = 'Various'
+  location: string = 'Various',
+  time: string = 'All Day'
 ) => {
     let curr = new Date(start);
     const stop = new Date(end);
@@ -166,7 +174,7 @@ const addRange = (
                      title: title,
                      location: location,
                      type: type,
-                     time: 'All Day'
+                     time: time
                  });
              }
         }
@@ -174,7 +182,9 @@ const addRange = (
     }
 };
 
-addRange('2027-04-21', '2027-05-28', 'Main Challenge', 'challenge');
+// Spring Challenge: 7 weeks, 19 Apr - 4 Jun 2027. Weekends and bank holidays are skipped,
+// as are days that already have an event listed above (e.g. the kick-off on 20 Apr).
+addRange('2027-04-19', '2027-06-04', 'Spring Challenge', 'challenge', 'TBC', '09:00-17:00');
 
 // Individual research days from the Semester 1 training plan.
 // Rendered in grey via the 'research' event type.

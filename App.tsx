@@ -14,7 +14,6 @@ import {
     LayoutGrid,
     List,
     Crosshair,
-    Info,
     Calendar as CalendarIcon
 } from 'lucide-react';
 
@@ -169,14 +168,7 @@ const App: React.FC = () => {
       {/* Main Content */}
       <main className="max-w-[1600px] mx-auto px-4 lg:px-8 py-8">
 
-        {view === 'agenda' && (
-            <>
-                <AgendaView weeks={weeks} todayStr={todayStr} onEventClick={setSelectedEvent} />
-                <div className="flex items-center justify-center gap-2 p-4 -mt-12 mb-8 rounded-lg border border-dashed border-gray-300 dark:border-slate-700 bg-gray-50 dark:bg-slate-900/60 text-sm text-gray-500 dark:text-slate-400 italic font-medium text-center">
-                    <Info size={16} className="text-[#a8861a] dark:text-[#D4AF37] shrink-0" />
-                </div>
-            </>
-        )}
+        {view === 'agenda' && <AgendaView weeks={weeks} todayStr={todayStr} onEventClick={setSelectedEvent} />}
 
         {view === 'calendar' && (
             <div className="bg-white dark:bg-slate-900 rounded-lg shadow-sm border border-gray-200 dark:border-slate-800 overflow-hidden hidden lg:block">
@@ -258,13 +250,6 @@ const App: React.FC = () => {
                             )})}
                         </div>
                     )})}
-                    {/* Final Row */}
-                    <div className="grid grid-cols-[80px_repeat(5,1fr)] bg-gray-50 dark:bg-slate-900/60 min-h-[60px]">
-                        <div className="col-span-6 flex items-center justify-center gap-2 p-4 text-sm text-gray-500 dark:text-slate-400 italic font-medium">
-                            <Info size={16} className="text-[#a8861a] dark:text-[#D4AF37] shrink-0" />
-                            Semester 2 schedule will be added in due course
-                        </div>
-                    </div>
                 </div>
             </div>
         )}
